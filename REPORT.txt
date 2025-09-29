@@ -1,0 +1,8 @@
+Decision Trees and Random Forests — Breast Cancer Dataset
+----------------------------------------------------------
+Decision Tree Accuracy: 0.9123
+Pruned Decision Tree Accuracy (max_depth=3): 0.9386
+Random Forest Accuracy: 0.9561
+
+Decision Tree CV mean: 0.9173
+Random Forest CV mean: 0.9561
